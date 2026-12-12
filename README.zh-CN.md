@@ -57,7 +57,7 @@
 
 ## 开发与分享资源
 
-按[AI 员工](https://docs.teloa.ai/develop/employees)、[AI 团队](https://docs.teloa.ai/develop/teams)、[应用](https://docs.teloa.ai/develop/apps)或[SKILL](https://docs.teloa.ai/develop/skills)开始，下载与社区版 0.2.4 匹配的完整示例。[分享与接收](https://docs.teloa.ai/guides/sharing)覆盖离线文件、在线链接、接收配置、官方审核与撤销。发布分享链接与目录上架分别处理；贡献目录资源按[投稿规范](CONTRIBUTING.md)操作。
+按[AI 员工](https://teloa.dev/docs/develop/employees)、[AI 团队](https://teloa.dev/docs/develop/teams)、[应用](https://teloa.dev/docs/develop/apps)或[SKILL](https://teloa.dev/docs/develop/skills)开始，下载与社区版 0.2.4 匹配的完整示例。[分享与接收](https://teloa.dev/docs/guides/sharing)覆盖离线文件、在线链接、接收配置、官方审核与撤销。发布分享链接与目录上架分别处理；贡献目录资源按[投稿规范](CONTRIBUTING.md)操作。
 
 ## 许可
 
