@@ -57,7 +57,7 @@ Entries marked `unsupported` cannot be added. Each entry page on market.teloa.ai
 
 ## Develop and share resources
 
-Start with [AI employees](https://docs.teloa.ai/en/develop/employees), [AI teams](https://docs.teloa.ai/en/develop/teams), [apps](https://docs.teloa.ai/en/develop/apps) or [SKILLs](https://docs.teloa.ai/en/develop/skills). Downloadable examples match Community 0.2.4. Follow [Sharing and receiving](https://docs.teloa.ai/en/guides/sharing) for offline files, online links, receiver setup, official review and revocation. Share publication and catalog listing are separate; catalog contributions follow [CONTRIBUTING](CONTRIBUTING.md).
+Start with [AI employees](https://teloa.dev/docs/en/develop/employees), [AI teams](https://teloa.dev/docs/en/develop/teams), [apps](https://teloa.dev/docs/en/develop/apps) or [SKILLs](https://teloa.dev/docs/en/develop/skills). Downloadable examples match Community 0.2.4. Follow [Sharing and receiving](https://teloa.dev/docs/en/guides/sharing) for offline files, online links, receiver setup, official review and revocation. Share publication and catalog listing are separate; catalog contributions follow [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Licensing
 
